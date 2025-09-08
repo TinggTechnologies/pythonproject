@@ -1,1 +1,2 @@
-print("Hello, World!")
+number = 2
+print(number)
