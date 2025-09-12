@@ -1,2 +1,1 @@
-number = 2
-print(number)
+print("Hello")
